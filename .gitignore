@@ -1,0 +1,5 @@
+.env
+output/
+excel_reports/
+employers.py
+__pycache__/
