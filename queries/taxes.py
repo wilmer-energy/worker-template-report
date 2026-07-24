@@ -1,7 +1,9 @@
-from queries.query import make_query
-from pydantic import BaseModel
 from datetime import datetime
 from typing import Any
+
+from pydantic import BaseModel
+
+from queries.query import make_query
 
 
 class Jurisdiction(BaseModel):

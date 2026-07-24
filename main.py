@@ -1,8 +1,10 @@
 import json
-from pathlib import Path
-from execute_queries import process_employers
 import time
+from pathlib import Path
+
 from employers import employers
+from execute_queries import process_employers
+
 
 def main():
     output_dir = Path("output")

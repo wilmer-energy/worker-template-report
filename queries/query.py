@@ -1,7 +1,8 @@
+import os
+from typing import Type, TypeVar
+
 import requests
 from dotenv import load_dotenv
-import os
-from typing import TypeVar, Type
 from pydantic import BaseModel
 
 T = TypeVar("T", bound=BaseModel)
