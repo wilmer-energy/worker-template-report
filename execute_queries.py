@@ -1,10 +1,12 @@
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from pay_policies import get_pay_policies, Employer, Worker
-from ssn import get_worker_ssn, WorkerSSNResponse
-from bank_account import get_bank_account, WorkerBankAccountResponse
-from taxes import get_taxes, WorkerTaxesSetupResponse
-from pydantic import BaseModel
 from time import sleep
+
+from pydantic import BaseModel
+
+from queries.bank_account import WorkerBankAccountResponse, get_bank_account
+from queries.pay_policies import Employer, Worker, get_pay_policies
+from queries.ssn import WorkerSSNResponse, get_worker_ssn
+from queries.taxes import WorkerTaxesSetupResponse, get_taxes
 
 
 class WorkerReport(BaseModel):

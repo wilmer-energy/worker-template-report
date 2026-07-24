@@ -1,4 +1,4 @@
-from query import make_query
+from queries.query import make_query
 from pydantic import BaseModel
 
 
